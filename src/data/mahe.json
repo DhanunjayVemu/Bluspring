@@ -1,131 +1,10 @@
 {
-  "Tuesday": {
-    "date": "01-12-2026",
-    "Breakfast": { "time": "7:30 AM - 9:30 AM", "note": "", "items": [
-      { "name": "SEMIYA PULAO", "type": "veg" },
-      { "name": "UPMA", "type": "veg" },
-      { "name": "CHUTNEY", "type": "veg" },
-      { "name": "MAKE YOUR OWN SANDWITCHES", "type": "veg" },
-      { "name": "WHITE & MULTI GRAIN BREAD", "type": "veg" },
-      { "name": "BANANA (FOR VEG)", "type": "veg" },
-      { "name": "BOILED EGG", "type": "nonveg" },
-      { "name": "BUTTER,JAM", "type": "veg" },
-      { "name": "TEA,COFFEE", "type": "veg" },
-      { "name": "HOT MILK ,BADAM MALT", "type": "veg" }
-    ] },
-    "Lunch": { "time": "12:00 PM - 2:00 PM", "note": "", "items": [
-      { "name": "CARROT ,BEANS , PORIAL", "type": "veg" },
-      { "name": "VEG CHETTINAD", "type": "veg" },
-      { "name": "DAL ADRAKKI", "type": "veg" },
-      { "name": "BRINJAL SAMBER", "type": "veg" },
-      { "name": "WHITE RICE & BROWN RICE", "type": "veg" },
-      { "name": "CHAPATHI", "type": "veg" },
-      { "name": "CURD (LIMITED),PICKLE", "type": "veg" },
-      { "name": "BROKEN WHEAT PAYASAM", "type": "veg" }
-    ] },
-    "Snacks": { "time": "4:30 PM - 5:45 PM", "note": "", "items": [
-      { "name": "SAMOSA", "type": "veg" },
-      { "name": "TOMATO KETCHUP", "type": "veg" },
-      { "name": "COOKIES", "type": "veg" },
-      { "name": "TEA,COFFEE,HOT MILK", "type": "veg" }
-    ] },
-    "Dinner": { "time": "7:30 PM - 9:30 PM", "note": "", "items": [
-      { "name": "PPOTATO SAANG", "type": "veg" },
-      { "name": "CHANA MASALA", "type": "veg" },
-      { "name": "TOMATO DAL", "type": "veg" },
-      { "name": "LEMON RASAM", "type": "veg" },
-      { "name": "WHITE RICE", "type": "veg" },
-      { "name": "POORI ( LIVE)", "type": "veg" },
-      { "name": "CURD (LIMITED),PICKLE", "type": "veg" },
-      { "name": "INDIAN SWEET", "type": "veg" }
-    ] }
-  },
   "Wednesday": {
-    "date": "02-12-2026",
+    "date": "09-12-2026",
     "Breakfast": { "time": "7:30 AM - 9:30 AM", "note": "", "items": [
       { "name": "IDLY", "type": "veg" },
-      { "name": "MEDHU VADA", "type": "veg" },
+      { "name": "VADA", "type": "veg" },
       { "name": "SAMBAR, CHUTNEY", "type": "veg" },
-      { "name": "MAKE YOUR OWN SANDWITCHES", "type": "veg" },
-      { "name": "WHITE & MULTI GRAIN BREAD", "type": "veg" },
-      { "name": "SPROUTS &CORNFLAKES", "type": "veg" },
-      { "name": "BUTTER,JAM", "type": "veg" },
-      { "name": "TEA,COFFEE", "type": "veg" },
-      { "name": "HOT MILK ,CHOCOLATE", "type": "veg" }
-    ] },
-    "Lunch": { "time": "12:00 PM - 2:00 PM", "note": "", "items": [
-      { "name": "TENDLY CHANA PALYA", "type": "veg" },
-      { "name": "RAJMA MASALA", "type": "veg" },
-      { "name": "DAL HYDRABADI", "type": "veg" },
-      { "name": "SAMBAR", "type": "veg" },
-      { "name": "WHITE RICE & BROWN RICE", "type": "veg" },
-      { "name": "CHAPATHI", "type": "veg" },
-      { "name": "BUTTERMILK (L)", "type": "veg" },
-      { "name": "SALAD", "type": "veg" }
-    ] },
-    "Snacks": { "time": "4:30 PM - 5:45 PM", "note": "", "items": [
-      { "name": "BASIN CHILLA", "type": "veg" },
-      { "name": "CHUTNEY", "type": "veg" },
-      { "name": "TEA,COFFEE,HOT MILK", "type": "veg" }
-    ] },
-    "Dinner": { "time": "7:30 PM - 9:30 PM", "note": "", "items": [
-      { "name": "POTATO PEANUT DRY", "type": "veg" },
-      { "name": "PANEER PALAK", "type": "veg" },
-      { "name": "LAUKI DAL", "type": "veg" },
-      { "name": "CORIANDER RASAM", "type": "veg" },
-      { "name": "WHITE RICE", "type": "veg" },
-      { "name": "CHAPATHI", "type": "veg" },
-      { "name": "CURD (LIMITED),PICKLE", "type": "veg" },
-      { "name": "HYDRABADI CHICKEN CHILLY", "type": "nonveg" }
-    ] }
-  },
-  "Thursday": {
-    "date": "03-12-2026",
-    "Breakfast": { "time": "7:30 AM - 9:30 AM", "note": "", "items": [
-      { "name": "ALOO MOOLI PAROTA", "type": "veg" },
-      { "name": "BROKEN WHEAT CORN UPPITU", "type": "veg" },
-      { "name": "CHATNEY ,CURD", "type": "veg" },
-      { "name": "MAKE YOUR OWN SANDWITCHES", "type": "veg" },
-      { "name": "WHITE & MULTI GRAIN BREAD", "type": "veg" },
-      { "name": "SPROUTS , BANANA", "type": "veg" },
-      { "name": "BUTTER,JAM", "type": "veg" },
-      { "name": "TEA,COFFEE", "type": "veg" },
-      { "name": "HOT MILK ,HORLICKS", "type": "veg" }
-    ] },
-    "Lunch": { "time": "12:00 PM - 2:00 PM", "note": "", "items": [
-      { "name": "RADISH SPROUTS UPKARI", "type": "veg" },
-      { "name": "SOYA MUTTER MASALA", "type": "veg" },
-      { "name": "DAL TADKA", "type": "veg" },
-      { "name": "RASAM", "type": "veg" },
-      { "name": "WHITE RICE & BROWN RICE", "type": "veg" },
-      { "name": "CHAPATHI", "type": "veg" },
-      { "name": "RAITHA", "type": "veg" },
-      { "name": "JEERA RICE", "type": "veg" },
-      { "name": "LIME JUICE", "type": "veg" }
-    ] },
-    "Snacks": { "time": "4:30 PM - 5:45 PM", "note": "", "items": [
-      { "name": "VEG STUFF BUN", "type": "veg" },
-      { "name": "TOMATO KETCHUP", "type": "veg" },
-      { "name": "CAKES", "type": "veg" },
-      { "name": "TEA,COFFEE,HOT MILK", "type": "veg" }
-    ] },
-    "Dinner": { "time": "7:30 PM - 9:30 PM", "note": "", "items": [
-      { "name": "POTATO CHILLY", "type": "veg" },
-      { "name": "VEG KOORMA", "type": "veg" },
-      { "name": "DAL MASALA", "type": "veg" },
-      { "name": "PEPPER RASAM", "type": "veg" },
-      { "name": "WHITE RICE", "type": "veg" },
-      { "name": "CHAPATHI", "type": "veg" },
-      { "name": "CURD (LIMITED),PICKLE", "type": "veg" },
-      { "name": "PAPAD", "type": "veg" }
-    ] }
-  },
-  "Friday": {
-    "date": "04-12-2026",
-    "Breakfast": { "time": "7:30 AM - 9:30 AM", "note": "", "items": [
-      { "name": "GHEE SADA DOSE", "type": "veg" },
-      { "name": "PULAO", "type": "veg" },
-      { "name": "CHUTNEY,SAMBAR", "type": "veg" },
       { "name": "MAKE YOUR OWN SANDWITCHES", "type": "veg" },
       { "name": "WHITE & MULTI GRAIN BREAD", "type": "veg" },
       { "name": "SPROUTS &CORNFLAKES", "type": "veg" },
@@ -134,92 +13,170 @@
       { "name": "HOT MILK ,BOURNAVITA", "type": "veg" }
     ] },
     "Lunch": { "time": "12:00 PM - 2:00 PM", "note": "", "items": [
-      { "name": "CABBAGE KARAMANI DRY", "type": "veg" },
-      { "name": "MIX PULSESS MASALA", "type": "veg" },
-      { "name": "DAL TOMATAR", "type": "veg" },
-      { "name": "SAMBAR", "type": "veg" },
+      { "name": "MIX VEG PORIAL", "type": "veg" },
+      { "name": "VEG KHOLAPURI", "type": "veg" },
+      { "name": "DAL JEERA", "type": "veg" },
+      { "name": "UDUPI SAMBAR", "type": "veg" },
       { "name": "WHITE RICE & BROWN RICE", "type": "veg" },
       { "name": "CHAPATHI", "type": "veg" },
-      { "name": "CURD (LIMITED)", "type": "veg" },
-      { "name": "RICE KHEER", "type": "veg" }
+      { "name": "BUTTERMILK (L)", "type": "veg" },
+      { "name": "SALAD", "type": "veg" }
     ] },
     "Snacks": { "time": "4:30 PM - 5:45 PM", "note": "", "items": [
-      { "name": "PAPDI CHAAT", "type": "veg" },
-      { "name": "CHUTNEY", "type": "veg" },
+      { "name": "VEG BURGER", "type": "veg" },
+      { "name": "TOMATO KETCHUP", "type": "veg" },
       { "name": "TEA,COFFEE,HOT MILK", "type": "veg" }
     ] },
     "Dinner": { "time": "7:30 PM - 9:30 PM", "note": "", "items": [
-      { "name": "DUM ALOO MASALA", "type": "veg" },
-      { "name": "PANEER KURCHAN", "type": "veg" },
-      { "name": "DAL MILONI", "type": "veg" },
-      { "name": "MYSORE RASAM", "type": "veg" },
+      { "name": "ALOO PALAK", "type": "veg" },
+      { "name": "PANEER MAKHANI", "type": "veg" },
+      { "name": "PALAK DAL", "type": "veg" },
+      { "name": "CORIANDER RASAM", "type": "veg" },
       { "name": "WHITE RICE", "type": "veg" },
       { "name": "CHAPATHI", "type": "veg" },
       { "name": "CURD (LIMITED),PICKLE", "type": "veg" },
-      { "name": "EGG CURRY", "type": "nonveg" }
+      { "name": "BUTTER CHICKEN", "type": "nonveg" }
     ] }
   },
-  "Saturday": {
-    "date": "05-12-2026",
+  "Thursday": {
+    "date": "10-12-2026",
     "Breakfast": { "time": "7:30 AM - 9:30 AM", "note": "", "items": [
-      { "name": "POORI KOORMA", "type": "veg" },
-      { "name": "SHEERA", "type": "veg" },
-      { "name": "CHUTNEY", "type": "veg" },
+      { "name": "ALOO GOBI PARATA", "type": "veg" },
+      { "name": "TOMATO BATH", "type": "veg" },
+      { "name": "CHUTNEY ,CURD", "type": "veg" },
       { "name": "MAKE YOUR OWN SANDWITCHES", "type": "veg" },
       { "name": "WHITE & MULTI GRAIN BREAD", "type": "veg" },
-      { "name": "SPROUTS , OATS HOT MILK", "type": "veg" },
+      { "name": "SPROUTS & BANANA", "type": "veg" },
       { "name": "BUTTER,JAM", "type": "veg" },
       { "name": "TEA,COFFEE", "type": "veg" },
       { "name": "HOT MILK ,CHOCOLATE", "type": "veg" }
     ] },
     "Lunch": { "time": "12:00 PM - 2:00 PM", "note": "", "items": [
-      { "name": "PUMPKIN KARAMANI KOOTU", "type": "veg" },
-      { "name": "VEG JALFREZE", "type": "veg" },
-      { "name": "DAL KOHLAPURI", "type": "veg" },
-      { "name": "SAMBAR", "type": "veg" },
+      { "name": "BEETROOT UPKARI", "type": "veg" },
+      { "name": "RAJMA MASALA", "type": "veg" },
+      { "name": "DAL TAMATOR", "type": "veg" },
+      { "name": "RASAM", "type": "veg" },
       { "name": "WHITE RICE & BROWN RICE", "type": "veg" },
       { "name": "CHAPATHI", "type": "veg" },
-      { "name": "CURD (LIMITED)", "type": "veg" },
-      { "name": "GREEN SALAD", "type": "veg" }
+      { "name": "CURD", "type": "veg" },
+      { "name": "VEG PULAO", "type": "veg" }
     ] },
     "Snacks": { "time": "4:30 PM - 5:45 PM", "note": "", "items": [
-      { "name": "VADA PAV", "type": "veg" },
-      { "name": "CHOPPED ONION ,CHILLY", "type": "veg" },
+      { "name": "BAKERY SPECIAL", "type": "veg" },
+      { "name": "TOMATO KETCHUP", "type": "veg" },
+      { "name": "MUFFIN", "type": "veg" },
       { "name": "TEA,COFFEE,HOT MILK", "type": "veg" }
     ] },
     "Dinner": { "time": "7:30 PM - 9:30 PM", "note": "", "items": [
-      { "name": "ALOO CHILLY FLAX", "type": "veg" },
-      { "name": "SOYA MUTTER", "type": "veg" },
-      { "name": "DAL MAKHANI", "type": "veg" },
-      { "name": "RASAM", "type": "veg" },
+      { "name": "CHOW CHOW CHILLY", "type": "veg" },
+      { "name": "BABYCORN ,MUSHROOM MUTTER", "type": "veg" },
+      { "name": "DAL METHI", "type": "veg" },
+      { "name": "PEPPER RASAM", "type": "veg" },
       { "name": "WHITE RICE", "type": "veg" },
       { "name": "CHAPATHI", "type": "veg" },
       { "name": "CURD (LIMITED),PICKLE", "type": "veg" },
-      { "name": "SWEET", "type": "veg" }
+      { "name": "PAPAD", "type": "veg" }
+    ] }
+  },
+  "Friday": {
+    "date": "11-12-2026",
+    "Breakfast": { "time": "7:30 AM - 9:30 AM", "note": "", "items": [
+      { "name": "ONION UTTAPPA & SET DOSE", "type": "veg" },
+      { "name": "BISIBELEBATH", "type": "veg" },
+      { "name": "GATTI CHUTNEY,SAMBAR", "type": "veg" },
+      { "name": "MAKE YOUR OWN SANDWITCHES", "type": "veg" },
+      { "name": "WHITE & MULTI GRAIN BREAD", "type": "veg" },
+      { "name": "SPROUTS &CORNFLAKES", "type": "veg" },
+      { "name": "BUTTER,JAM", "type": "veg" },
+      { "name": "TEA,COFFEE", "type": "veg" },
+      { "name": "HOT MILK ,BADAM MALT", "type": "veg" }
+    ] },
+    "Lunch": { "time": "12:00 PM - 2:00 PM", "note": "", "items": [
+      { "name": "LONGBEANS PORIAL", "type": "veg" },
+      { "name": "METHI MUTTER MASALA", "type": "veg" },
+      { "name": "DAL ANGARA", "type": "veg" },
+      { "name": "DRUMSTICK SAMBAR", "type": "veg" },
+      { "name": "WHITE RICE & BROWN RICE", "type": "veg" },
+      { "name": "CHAPATHI", "type": "veg" },
+      { "name": "CURD (LIMITED),PICKLE", "type": "veg" },
+      { "name": "CHANA DAL PAYASAM", "type": "veg" }
+    ] },
+    "Snacks": { "time": "4:30 PM - 5:45 PM", "note": "", "items": [
+      { "name": "DAHIVADA", "type": "veg" },
+      { "name": "TEA,COFFEE,HOT MILK", "type": "veg" }
+    ] },
+    "Dinner": { "time": "7:30 PM - 9:30 PM", "note": "", "items": [
+      { "name": "ALOO JEERA", "type": "veg" },
+      { "name": "PANEER MIRCH MASALA", "type": "veg" },
+      { "name": "DAL LASOONI", "type": "veg" },
+      { "name": "GINGER RASAM", "type": "veg" },
+      { "name": "WHITE RICE", "type": "veg" },
+      { "name": "CHAPATHI", "type": "veg" },
+      { "name": "CURD (LIMITED),PICKLE", "type": "veg" },
+      { "name": "MANGALORE EGG CURRY", "type": "nonveg" }
+    ] }
+  },
+  "Saturday": {
+    "date": "12-12-2026",
+    "Breakfast": { "time": "7:30 AM - 9:30 AM", "note": "", "items": [
+      { "name": "POORI CHOLE", "type": "veg" },
+      { "name": "PINEAPPLE SHEERA", "type": "veg" },
+      { "name": "MAKE YOUR OWN SANDWITCHES", "type": "veg" },
+      { "name": "WHITE & MULTI GRAIN BREAD", "type": "veg" },
+      { "name": "OATS, HOT MILK", "type": "veg" },
+      { "name": "SPROUTS &OATS", "type": "veg" },
+      { "name": "BUTTER,JAM", "type": "veg" },
+      { "name": "TEA,COFFEE", "type": "veg" },
+      { "name": "HOT MILK ,CHOCOLATE", "type": "veg" }
+    ] },
+    "Lunch": { "time": "12:00 PM - 2:00 PM", "note": "", "items": [
+      { "name": "NOOLKHOL HARAMOONG DRY", "type": "veg" },
+      { "name": "ERISSERY(PUMPKIN KARAMANI)", "type": "veg" },
+      { "name": "RADISH DAL", "type": "veg" },
+      { "name": "KERALA SAMBAR", "type": "veg" },
+      { "name": "WHITE RICE & BROWN RICE", "type": "veg" },
+      { "name": "JEERA CHAPATHI", "type": "veg" },
+      { "name": "CURD (LIMITED),PICKLE", "type": "veg" },
+      { "name": "SALAD", "type": "veg" },
+      { "name": "LIME JUICE", "type": "veg" }
+    ] },
+    "Snacks": { "time": "4:30 PM - 5:45 PM", "note": "", "items": [
+      { "name": "PAV BHAJI", "type": "veg" },
+      { "name": "CHOPPED ONION", "type": "veg" },
+      { "name": "TEA,COFFEE,HOT MILK", "type": "veg" }
+    ] },
+    "Dinner": { "time": "7:30 PM - 9:30 PM", "note": "", "items": [
+      { "name": "ALOO GOBI MUTTER", "type": "veg" },
+      { "name": "KARAMANI MASALA", "type": "veg" },
+      { "name": "DAL MAKHANI", "type": "veg" },
+      { "name": "RASAM", "type": "veg" },
+      { "name": "WHITE & BROWN RICE", "type": "veg" },
+      { "name": "CHAPATHI", "type": "veg" },
+      { "name": "CURD (LIMITED),PICKLE", "type": "veg" },
+      { "name": "SWEET OF THE DAY", "type": "veg" }
     ] }
   },
   "Sunday": {
-    "date": "06-12-2026",
+    "date": "13-12-2026",
     "Breakfast": { "time": "7:30 AM - 9:30 AM", "note": "", "items": [
-      { "name": "MYSORE MASALA DOSA", "type": "veg" },
-      { "name": "INDORI POHA", "type": "veg" },
+      { "name": "MASALA DOSA", "type": "veg" },
+      { "name": "BOMBAY POHA", "type": "veg" },
       { "name": "SAMBAR, CHUTNEY", "type": "veg" },
       { "name": "MAKE YOUR OWN SANDWITCHES", "type": "veg" },
       { "name": "WHITE & MULTI GRAIN BREAD", "type": "veg" },
       { "name": "SPROUTS", "type": "veg" },
       { "name": "BUTTER,JAM", "type": "veg" },
       { "name": "TEA,COFFEE", "type": "veg" },
-      { "name": "HOT MILK ,BADAM MALT", "type": "veg" }
+      { "name": "HOT MILK ,HORLICKS", "type": "veg" }
     ] },
     "Lunch": { "time": "12:00 PM - 2:00 PM", "note": "", "items": [
-      { "name": "PANEER LABABDAR", "type": "veg" },
+      { "name": "PANEER BUTTER MASALA", "type": "veg" },
       { "name": "VEG BIRIYANI", "type": "veg" },
-      { "name": "KIMCHI DAL", "type": "veg" },
-      { "name": "SAMBAR", "type": "veg" },
+      { "name": "DAL FRY", "type": "veg" },
       { "name": "WHITE RICE", "type": "veg" },
       { "name": "CHAPATHI", "type": "veg" },
       { "name": "RAITHA", "type": "veg" },
-      { "name": "CHICKEN 65", "type": "nonveg" },
+      { "name": "CHICKEN KEBAB", "type": "nonveg" },
       { "name": "CHICKEN BIRIYANI", "type": "nonveg" }
     ] },
     "Snacks": { "time": "4:30 PM - 5:45 PM", "note": "", "items": [
@@ -229,53 +186,94 @@
       { "name": "TEA,COFFEE,HOT MILK", "type": "veg" }
     ] },
     "Dinner": { "time": "7:30 PM - 9:30 PM", "note": "", "items": [
-      { "name": "BENDI DO'PIAZA", "type": "veg" },
-      { "name": "MULTANI CHOLE", "type": "veg" },
-      { "name": "DAL FRY", "type": "veg" },
+      { "name": "BHINDI DO PIAZA", "type": "veg" },
+      { "name": "PINDI CHOLE", "type": "veg" },
+      { "name": "DAL DIL SAAG", "type": "veg" },
+      { "name": "SAMBAR", "type": "veg" },
+      { "name": "WHITE RICE", "type": "veg" },
+      { "name": "PLAIN ROTI", "type": "veg" },
+      { "name": "CURD (LIMITED),PICKLE", "type": "veg" },
+      { "name": "PAPPAD", "type": "veg" }
+    ] }
+  },
+  "Monday": {
+    "date": "14-12-2026",
+    "Breakfast": { "time": "7:30 AM - 9:30 AM", "note": "", "items": [
+      { "name": "ALOO PALAK PARATA", "type": "veg" },
+      { "name": "COCONUT UPMA UPMA", "type": "veg" },
+      { "name": "TOMATO CHUTNEY, CURD", "type": "veg" },
+      { "name": "MAKE YOUR OWN SANDWITCHES", "type": "veg" },
+      { "name": "WHITE & MULTI GRAIN BREAD", "type": "veg" },
+      { "name": "SPROUTS &OATS", "type": "veg" },
+      { "name": "BUTTER,JAM", "type": "veg" },
+      { "name": "TEA,COFFEE", "type": "veg" },
+      { "name": "HOT MILK ,BOURNAVITA", "type": "veg" }
+    ] },
+    "Lunch": { "time": "12:00 PM - 2:00 PM", "note": "", "items": [
+      { "name": "AVIAL", "type": "veg" },
+      { "name": "MIX PULSE PALAK", "type": "veg" },
+      { "name": "LASOONI DAL", "type": "veg" },
+      { "name": "RASAM", "type": "veg" },
+      { "name": "WHITE RICE & BROWN RICE", "type": "veg" },
+      { "name": "CHAPATHI", "type": "veg" },
+      { "name": "RAITHA ,PICKLE", "type": "veg" },
+      { "name": "TOMATO RICE", "type": "veg" }
+    ] },
+    "Snacks": { "time": "4:30 PM - 5:45 PM", "note": "", "items": [
+      { "name": "BOMBAY SANWITCH", "type": "veg" },
+      { "name": "TOMATO KETCHUP", "type": "veg" },
+      { "name": "TEA,COFFEE,HOT MILK", "type": "veg" }
+    ] },
+    "Dinner": { "time": "7:30 PM - 9:30 PM", "note": "", "items": [
+      { "name": "ALOO BAINGAN DRY", "type": "veg" },
+      { "name": "GOBI MANCHURIAN", "type": "veg" },
+      { "name": "DAL BANJARA", "type": "veg" },
       { "name": "SAMBAR", "type": "veg" },
       { "name": "WHITE RICE", "type": "veg" },
       { "name": "CHAPATHI", "type": "veg" },
       { "name": "CURD (LIMITED),PICKLE", "type": "veg" },
-      { "name": "PAPAD", "type": "veg" }
+      { "name": "EGG 65", "type": "nonveg" }
     ] }
   },
-  "Monday": {
-    "date": "07-12-2026",
+  "Tuesday": {
+    "date": "15-12-2026",
     "Breakfast": { "time": "7:30 AM - 9:30 AM", "note": "", "items": [
-      { "name": "VEG PANEER PARATA", "type": "veg" },
-      { "name": "WWHEAT RAVA UPMA", "type": "veg" },
-      { "name": "CHUTNEY,CURD", "type": "veg" },
+      { "name": "SEMIYA PULAO", "type": "veg" },
+      { "name": "BISIBELEBATH", "type": "veg" },
+      { "name": "CHUTNEY", "type": "veg" },
       { "name": "MAKE YOUR OWN SANDWITCHES", "type": "veg" },
       { "name": "WHITE & MULTI GRAIN BREAD", "type": "veg" },
-      { "name": "SPROUTS , OATS HOT MILK", "type": "veg" },
+      { "name": "BANANA (FOR VEG)", "type": "veg" },
+      { "name": "BOILED EGG", "type": "nonveg" },
       { "name": "BUTTER,JAM", "type": "veg" },
       { "name": "TEA,COFFEE", "type": "veg" },
       { "name": "HOT MILK ,CHOCOLATE", "type": "veg" }
     ] },
     "Lunch": { "time": "12:00 PM - 2:00 PM", "note": "", "items": [
-      { "name": "BEETROOT PALYA", "type": "veg" },
-      { "name": "VEG KURCHAN", "type": "veg" },
-      { "name": "DAL JEERA FRY", "type": "veg" },
-      { "name": "RASAM", "type": "veg" },
+      { "name": "YAM CHANA PALYA", "type": "veg" },
+      { "name": "VEG HANDI", "type": "veg" },
+      { "name": "DAL ADRAKKI", "type": "veg" },
+      { "name": "BRINJAL SAMBER", "type": "veg" },
       { "name": "WHITE RICE & BROWN RICE", "type": "veg" },
       { "name": "CHAPATHI", "type": "veg" },
       { "name": "CURD (LIMITED),PICKLE", "type": "veg" },
-      { "name": "PEAS PULAO", "type": "veg" }
+      { "name": "SEMIYA KHEER", "type": "veg" }
     ] },
     "Snacks": { "time": "4:30 PM - 5:45 PM", "note": "", "items": [
-      { "name": "MAGGI", "type": "veg" },
+      { "name": "PUNJABI SAMOSA", "type": "veg" },
       { "name": "TOMATO KETCHUP", "type": "veg" },
+      { "name": "STRAWBERRY RUSK", "type": "veg" },
       { "name": "TEA,COFFEE,HOT MILK", "type": "veg" }
     ] },
     "Dinner": { "time": "7:30 PM - 9:30 PM", "note": "", "items": [
-      { "name": "ALOO METHI", "type": "veg" },
-      { "name": "PANEER CORN KOORMA", "type": "veg" },
-      { "name": "METHI DAL", "type": "veg" },
-      { "name": "SAMBAR", "type": "veg" },
+      { "name": "VEG KOORMA", "type": "veg" },
+      { "name": "AMRUTHSARI CHOLE", "type": "veg" },
+      { "name": "LAUKI DAL", "type": "veg" },
+      { "name": "LEMON RASAM", "type": "veg" },
       { "name": "WHITE RICE", "type": "veg" },
-      { "name": "CHAPATHI", "type": "veg" },
+      { "name": "POORI ( LIVE)", "type": "veg" },
       { "name": "CURD (LIMITED),PICKLE", "type": "veg" },
-      { "name": "EGG GHEE ROST", "type": "nonveg" }
+      { "name": "INDIAN SWEET", "type": "veg" }
     ] }
   }
 }
